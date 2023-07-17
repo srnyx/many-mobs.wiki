@@ -1,9 +1,8 @@
 [Website]: https://srnyx.xyz
 [Modrinth]: https://modrinth.com/plugin/many-mobs
-[Polymart]: https://polymart.org/resource/####
-[Spigot]: https://spigotmc.org/resources/######
-[BuiltByBit]: https://builtbybit.com/resources/#####
+[Spigot]: https://spigotmc.org/resources/109423
 [Bukkit]: https://dev.bukkit.org/projects/many-mobs
+[GitHub]: https://github.com/srnyx/many-mobs/releases
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://srnyx.xyz/discord
@@ -17,6 +16,6 @@
 > © 2023 **[srnyx](https://srnyx.xyz)**  
 > Thank you for using my plugin
 >
-> **[Modrinth]** | **[Polymart]** | **[Spigot]** | **[BuiltByBit]** | **[Bukkit]**
+> **[Modrinth]** | **[Polymart]** | **[Spigot]** | **[Bukkit]** | **[GitHub]**
 > 
 > [![discordImg]][discord] [![issuesImg]][issues] [![starsImg]][stars]
